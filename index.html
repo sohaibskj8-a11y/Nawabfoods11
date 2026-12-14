@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nawab Foods – Bar B-Q, Karahi &amp; Nihari | Sukkur</title>
+<meta name="description" content="Nawab Foods, Masoom Shah, Sukkur. Bar B-Q, karahi, nihari aur rolls. Online order seedha WhatsApp par.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&amp;family=Mukta:wght@400;500;700&amp;family=Noto+Nastaliq+Urdu:wght@500;700&amp;display=swap">
+<style>
+:root{--paper:#f6eedf;--card:#fffaf0;--ink:#1a1511;--mute:#756a5c;--line:#dccfb8;--saf:#c4601a;--saf-ink:#fff;--dk:#16120f;--dk2:#211b16;--cream:#f3e7d1;--wa:#1d9d50;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#120f0c;--card:#1c1712;--ink:#f1e5cf;--mute:#a09280;--line:#33291f;--saf:#e8842e;--saf-ink:#16120f}}
+:root[data-theme="dark"]{--paper:#120f0c;--card:#1c1712;--ink:#f1e5cf;--mute:#a09280;--line:#33291f;--saf:#e8842e;--saf-ink:#16120f}
+html{scroll-behavior:smooth;scroll-padding-top:calc(120px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.6 Mukta,system-ui,sans-serif}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;margin:0;line-height:1.15}
+a{color:inherit}
+.w{max-width:980px;margin:0 auto;padding:0 20px}
+.ur{font-family:'Noto Nastaliq Urdu','Jameel Noori Nastaleeq',serif;font-weight:700}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:8;background:var(--dk);color:var(--cream);border-bottom:1px solid #3a2f25}
+.nb{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:baseline;gap:10px;text-decoration:none}
+.brand b{font:700 22px 'Playfair Display',serif;letter-spacing:.06em}
+.brand .ur{color:var(--saf);font-size:20px}
+.nb nav{display:flex;gap:22px;align-items:center;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.nb nav a{text-decoration:none;opacity:.85}
+.nb nav a.o{background:var(--saf);color:var(--saf-ink);opacity:1;padding:8px 16px;font-weight:700;border-radius:2px}
+@media(max-width:620px){.nb nav a:not(.o){display:none}}
+.hero{background:var(--dk);color:var(--cream);position:relative;overflow:hidden;padding:64px 0 0}
+.hero::before{content:"نواب";position:absolute;right:-10px;top:10px;font:700 clamp(150px,34vw,360px)/1 'Noto Nastaliq Urdu',serif;color:#fff;opacity:.04;pointer-events:none}
+.eye{display:flex;align-items:center;gap:12px;color:var(--saf);font-weight:700;letter-spacing:.22em;font-size:12px;text-transform:uppercase}
+.eye::before{content:"";width:34px;height:1px;background:var(--saf)}
+.hero h1{font-size:clamp(40px,8.5vw,78px);font-weight:800;margin:16px 0 18px;max-width:11em}
+.hero h1 em{font-style:italic;color:var(--saf);font-weight:700}
+.hero p{max-width:470px;color:#c9bba3;margin:0 0 28px;font-size:17px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.b1,.b2{font:700 14px Mukta,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:14px 26px;text-decoration:none;border-radius:2px;border:1px solid var(--saf);cursor:pointer}
+.b1{background:var(--saf);color:var(--saf-ink)}
+.b2{color:var(--cream)}
+.strip{margin-top:54px;border-top:1px solid #3a2f25;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.strip div{padding:20px 18px 20px 0;border-right:1px solid #2c241c}
+.strip div:last-child{border:0}
+.strip b{display:block;font:700 26px 'Playfair Display',serif;color:var(--cream)}
+.strip span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#a09280}
+.orn{display:flex;align-items:center;gap:14px;color:var(--saf);margin:0 auto 10px;justify-content:center}
+.orn::before,.orn::after{content:"";height:1px;width:60px;background:var(--saf);opacity:.6}
+.orn i{width:7px;height:7px;background:var(--saf);transform:rotate(45deg)}
+.sec{padding:64px 0 8px}
+.ttl{text-align:center;margin-bottom:34px}
+.ttl h2{font-size:clamp(30px,5vw,44px)}
+.ttl p{color:var(--mute);margin:8px 0 0}
+.picks{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.pk{background:var(--card);border:1px solid var(--line);padding:22px 20px;border-top:3px solid var(--saf)}
+.pk small{color:var(--saf);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:11px}
+.pk h3{font-size:21px;margin:6px 0 4px}
+.pk .f{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+.pk .f b{font:700 20px 'Playfair Display',serif}
+.cn{position:sticky;top:calc(60px + env(safe-area-inset-top,0px));z-index:6;background:var(--paper);border-bottom:1px solid var(--line);margin-top:56px}
+.cn .w{display:flex;gap:8px;overflow-x:auto;padding-top:12px;padding-bottom:12px;justify-content:center}
+.cn a{white-space:nowrap;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:8px 16px;border:1px solid var(--line);border-radius:2px}
+.cn a:hover{border-color:var(--saf);color:var(--saf)}
+.cat{padding-top:44px}
+.cat h2{font-size:30px;display:flex;align-items:center;gap:16px}
+.cat h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.cat .sub{color:var(--mute);font-size:14px;margin:2px 0 8px}
+.it{display:flex;align-items:center;gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}
+.it .n{font-weight:700;font-size:17px}
+.it .n small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.it .dots{flex:1;border-bottom:2px dotted var(--line);min-width:16px;align-self:center;margin-top:6px}
+.it .p{font:700 18px 'Playfair Display',serif;white-space:nowrap}
+.it .s{min-width:92px;text-align:right}
+@media(max-width:520px){.it .dots{display:none}.it .n{flex:1}}
+.add{border:1px solid var(--saf);background:transparent;color:var(--saf);font:700 12px Mukta,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:8px 16px;border-radius:2px;cursor:pointer}
+.add:hover{background:var(--saf);color:var(--saf-ink)}
+.q{display:inline-flex;align-items:center;border:1px solid var(--saf);border-radius:2px}
+.q button{width:32px;height:32px;border:0;background:none;color:var(--saf);font-size:19px;cursor:pointer}
+.q b{min-width:24px;text-align:center}
+.note{font-size:13px;color:var(--mute);margin-top:16px}
+.steps{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border:1px solid var(--line);background:var(--card)}
+.steps div{padding:28px 24px;border-right:1px solid var(--line)}
+.steps div:last-child{border:0}
+.steps b{font:700 40px 'Playfair Display',serif;color:var(--saf);display:block;line-height:1}
+.steps h3{font-size:19px;margin:10px 0 4px}
+.steps p{margin:0;color:var(--mute);font-size:15px}
+.visit{background:var(--dk);color:var(--cream);margin-top:72px;padding:56px 0}
+.visit .g{display:grid;gap:34px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.visit h3{font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--saf);font-family:Mukta,sans-serif;font-weight:700;margin-bottom:10px}
+.visit p{margin:0;color:#d4c7ae}
+.visit a{color:var(--cream)}
+.vb{font:800 clamp(34px,6vw,52px)/1.1 'Playfair Display',serif;margin-bottom:34px}
+footer{background:#0d0b09;color:#8b7e6c;text-align:center;font-size:13px;padding:20px 20px 110px}
+#bar{position:fixed;left:0;right:0;bottom:0;display:none;z-index:9;background:var(--dk);border-top:1px solid #3a2f25;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))}
+#bar button{max-width:700px;margin:0 auto;width:100%;display:flex;justify-content:space-between;align-items:center;background:var(--saf);color:var(--saf-ink);border:0;padding:14px 18px;font:700 14px Mukta,sans-serif;letter-spacing:.12em;text-transform:uppercase;border-radius:2px;cursor:pointer}
+#ov{position:fixed;inset:0;background:rgba(10,8,6,.72);z-index:20;display:none;align-items:flex-end;justify-content:center}
+#ov.on{display:flex}
+.sh{background:var(--paper);width:100%;max-width:580px;max-height:94%;overflow:auto;padding:24px 20px calc(24px + env(safe-area-inset-bottom,0px));border-top:4px solid var(--saf)}
+.sh h2{font-size:28px}
+.x{float:right;background:none;border:0;font-size:30px;line-height:1;color:var(--mute);cursor:pointer}
+.ln{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.ln .r{display:flex;align-items:center;gap:10px}
+.ln .r span.m{min-width:72px;text-align:right;font-weight:700}
+.tt{display:flex;justify-content:space-between;font:700 24px 'Playfair Display',serif;padding:14px 0 4px}
+label.l{display:block;font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin:16px 0 5px;color:var(--mute)}
+input[type=text],input[type=tel],textarea{width:100%;font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:2px;background:var(--card);color:var(--ink)}
+input:focus,textarea:focus{outline:2px solid var(--saf);outline-offset:-1px}
+.sg{display:flex;gap:8px}
+.sg label{flex:1;border:1px solid var(--line);padding:11px;text-align:center;font-weight:700;cursor:pointer;background:var(--card);border-radius:2px}
+.sg input{display:none}
+.sg label:has(input:checked){border-color:var(--saf);color:var(--saf);box-shadow:inset 0 0 0 1px var(--saf)}
+.send{margin-top:18px;width:100%;background:var(--wa);color:#fff;border:0;padding:16px;font:700 14px Mukta,sans-serif;letter-spacing:.14em;text-transform:uppercase;border-radius:2px;cursor:pointer}
+.err{color:#c0392b;font-size:13px;min-height:18px;margin-top:8px}
+.em{color:var(--mute);padding:12px 0}
+</style>
+</head>
+<body>
+<header><div class="w nb">
+<a class="brand" href="#top"><b>NAWAB FOODS</b><span class="ur">نواب</span></a>
+<nav><a href="#menu">Menu</a><a href="#how">How to order</a><a href="#visit">Visit</a><a class="o" href="#menu">Order</a></nav>
+</div></header>
+
+<section class="hero" id="top"><div class="w">
+<div class="eye">Masoom Shah · Sukkur</div>
+<h1>Sukkur ka apna <em>Nawabi</em> zaiqa</h1>
+<p>Charcoal par pakay tikka aur boti, dum wali nihari aur taaza karahi. Menu se chunein, order WhatsApp par bhejein, hum taiyar karenge.</p>
+<div class="btns"><a class="b1" href="#menu">Order Now</a><a class="b2" href="tel:+923323162020">Call 0332-3162020</a></div>
+<div class="strip">
+<div><b>4.1 / 5</b><span>418 Google reviews</span></div>
+<div><b>4:30 pm</b><span>Opens daily</span></div>
+<div><b>Rs 1–1,000</b><span>Per person</span></div>
+<div><b>Cash</b><span>Payment</span></div>
+</div>
+</div></section>
+
+<main class="w">
+<section class="sec">
+<div class="ttl"><div class="orn"><i></i></div><h2>House Favourites</h2><p>Jin ko sab se pehle try karna chahiye</p></div>
+<div class="picks" id="picks"></div>
+</section>
+</main>
+
+<div class="cn"><div class="w" id="cn"></div></div>
+<main class="w" id="menu"></main>
+
+<main class="w" id="how"><section class="sec">
+<div class="ttl"><div class="orn"><i></i></div><h2>Order in 3 Steps</h2></div>
+<div class="steps">
+<div><b>01</b><h3>Items chunein</h3><p>Menu se apni pasand ke items add karein.</p></div>
+<div><b>02</b><h3>Details likhein</h3><p>Naam, number aur address likh kar order check karein.</p></div>
+<div><b>03</b><h3>WhatsApp par bhejein</h3><p>Ek tap par poora order hamare WhatsApp par aa jata hai.</p></div>
+</div></section></main>
+
+<section class="visit" id="visit"><div class="w">
+<div class="vb">Aaiye, Masoom Shah<br>mein milte hain.</div>
+<div class="g">
+<div><h3>Address</h3><p>Masoom Shah, Sukkur<br>Near Shahi Bazaar, Minara Road</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Nawab+Restaurant+Masoom+Shah+Sukkur">Get directions →</a></p></div>
+<div><h3>Hours</h3><p>Daily from 4:30 pm<br>Outdoor seating available</p></div>
+<div><h3>Phone</h3><p><a href="tel:+923323162020">0332-3162020</a><br><a href="tel:+923101373103">0310-1373103</a></p></div>
+</div></div></section>
+<footer>© Nawab Foods, Sukkur · Prices as per current menu and may change without notice.</footer>
+
+<div id="bar"><button id="bb"><span id="bn">0 items</span><span>View order · <span id="bt">Rs 0</span></span></button></div>
+
+<div id="ov"><div class="sh">
+<button class="x" id="x" aria-label="Close">×</button>
+<h2>Your Order</h2>
+<div id="ls"></div>
+<div class="tt"><span>Total</span><span id="tot">Rs 0</span></div>
+<label class="l">Name</label><input type="text" id="nm" autocomplete="name" placeholder="Aap ka naam">
+<label class="l">Phone number</label><input type="tel" id="ph" autocomplete="tel" placeholder="03xx xxxxxxx">
+<label class="l">Order type</label>
+<div class="sg"><label><input type="radio" name="ty" value="Home Delivery" checked>Home Delivery</label><label><input type="radio" name="ty" value="Pickup">Pickup</label></div>
+<div id="aw"><label class="l">Delivery address</label><textarea id="ad" rows="2" placeholder="Poora address, area, landmark"></textarea></div>
+<label class="l">Special instructions (optional)</label><textarea id="nt" rows="2" placeholder="Jaise: mirch kam, extra raita"></textarea>
+<p class="note">Delivery charges aur time WhatsApp par confirm honge. Payment cash.</p>
+<div class="err" id="err"></div>
+<button class="send" id="send">Send order on WhatsApp</button>
+</div></div>
+
+<script>
+var WA="923323162020";
+/* Cloudflare Worker ka URL yahan paste karein, jaise "https://nawab-orders.yourname.workers.dev". Khali ho to purana wa.me tareeqa chalega. */
+var WORKER_URL="";
+var MENU=[
+{n:"Bar B-Q",id:"bbq",s:"Charcoal grill",i:[["Chicken Malai Tikka",500],["Chicken Tikka Chest",450],["Chicken Tikka Leg",410],["Chicken Boti Boneless",650,"16 pcs"],["Chicken Malai Boti",700,"16 pcs"],["Beef Bihari Boti",500,"16 pcs"],["Seekh Kabab",400,"4 kabab"],["Gola Kabab",500,"4 kabab"],["Chicken Kabab",650,"4 kabab"]]},
+{n:"Karahi & Nihari",id:"kar",s:"Deg se seedha",i:[["Chicken Karahi",2000],["Chicken White Karahi",3200],["Single Nihari",350],["Single Nihari Half Maghaz",700],["Fry Nihari",400],["Maghaz Fry Tomato",650],["Single Nihari Full Maghaz",1000]]},
+{n:"Rolls",id:"roll",s:"Bar B-Q & Roll Jamboo",i:[["Chicken Roll Boneless",450],["Chicken Malai Boti Roll",450],["Chicken Kabab Roll",450],["Beef Kabab Roll",350],["Beef Boti Roll",350]]},
+{n:"Paratha & Chapati",id:"par",s:"Sides & drinks",i:[["Poori Paratha",90],["Chapati",20],["Halwa Suji",60],["Raita",80],["Salad",50],["Cold Drink",70,"Small"],["Cold Drink",200,"Large"]]}
+];
+var PICKS=["Chicken Malai Tikka","Single Nihari","Chicken Malai Boti Roll"],TAG=["Bar B-Q","Nihari","Roll"];
+var cart={},items=[],$=function(i){return document.getElementById(i)};
+var h="",nv="";
+MENU.forEach(function(c){
+ nv+='<a href="#'+c.id+'">'+c.n+'</a>';
+ h+='<section class="cat" id="'+c.id+'"><h2>'+c.n.replace("&","&amp;")+'</h2><div class="sub">'+c.s.replace("&","&amp;")+'</div>';
+ c.i.forEach(function(it){
+  var k=items.length,sz=it[2]==="Small"||it[2]==="Large";
+  items.push({name:it[0]+(sz?" ("+it[2]+")":""),price:it[1]});
+  h+='<div class="it"><div class="n">'+it[0]+((it[2])?'<small>'+it[2]+'</small>':'')+'</div><div class="dots"></div><div class="p">Rs '+it[1]+'</div><div class="s" data-slot="'+k+'"></div></div>';
+ });
+ h+='</section>';
+});
+h+='<p class="note">Karahi ke rates menu ke mutabiq hain. Weight ya quantity ke liye "Special instructions" mein likh dein, WhatsApp par confirm ho jayega.</p>';
+$("menu").innerHTML=h;$("cn").innerHTML=nv;
+var ph="";
+PICKS.forEach(function(p,j){
+ var k=items.findIndex(function(x){return x.name===p});
+ ph+='<div class="pk"><small>'+TAG[j]+'</small><h3>'+p+'</h3><div class="f"><b>Rs '+items[k].price+'</b><span data-slot="'+k+'"></span></div></div>';
+});
+$("picks").innerHTML=ph;
+function draw(k){
+ var q=cart[k]||0,html=q?'<span class="q"><button data-k="'+k+'" data-d="-1">−</button><b>'+q+'</b><button data-k="'+k+'" data-d="1">+</button></span>':'<button class="add" data-k="'+k+'" data-d="1">Add</button>';
+ document.querySelectorAll('[data-slot="'+k+'"]').forEach(function(e){e.innerHTML=html});
+}
+items.forEach(function(_,k){draw(k)});
+function totals(){var n=0,t=0;for(var k in cart){n+=cart[k];t+=cart[k]*items[k].price}return[n,t]}
+function bar(){var s=totals();$("bar").style.display=s[0]?"block":"none";$("bn").textContent=s[0]+(s[0]>1?" items":" item");$("bt").textContent="Rs "+s[1]}
+function lines(){
+ var s=totals(),o="";
+ for(var k in cart)o+='<div class="ln"><span>'+items[k].name+'</span><span class="r"><span class="q"><button data-k="'+k+'" data-d="-1">−</button><b>'+cart[k]+'</b><button data-k="'+k+'" data-d="1">+</button></span><span class="m">Rs '+cart[k]*items[k].price+'</span></span></div>';
+ $("ls").innerHTML=o||'<div class="em">Cart khali hai.</div>';
+ $("tot").textContent="Rs "+s[1];
+ if(!s[0])$("ov").classList.remove("on");
+}
+document.addEventListener("click",function(e){
+ var b=e.target.closest("button[data-k]");if(!b)return;
+ var k=+b.dataset.k;cart[k]=Math.max(0,(cart[k]||0)+(+b.dataset.d));if(!cart[k])delete cart[k];
+ draw(k);bar();if($("ov").classList.contains("on"))lines();
+});
+$("bb").onclick=function(){lines();$("ov").classList.add("on")};
+$("x").onclick=function(){$("ov").classList.remove("on")};
+$("ov").onclick=function(e){if(e.target===this)this.classList.remove("on")};
+document.querySelectorAll('input[name=ty]').forEach(function(r){r.onchange=function(){$("aw").style.display=this.value==="Pickup"?"none":"block"}});
+$("send").onclick=function(){
+ var s=totals(),nm=$("nm").value.trim(),pn=$("ph").value.trim(),ty=document.querySelector('input[name=ty]:checked').value,ad=$("ad").value.trim(),nt=$("nt").value.trim();
+ if(!s[0]){$("err").textContent="Pehle kuch items add karein.";return}
+ if(!nm){$("err").textContent="Apna naam likhein.";return}
+ if(pn.replace(/\D/g,"").length<10){$("err").textContent="Sahi phone number likhein.";return}
+ if(ty!=="Pickup"&&!ad){$("err").textContent="Delivery address likhein.";return}
+ $("err").textContent="";
+ var m="*NEW ORDER – Nawab Foods*\n\n";
+ for(var k in cart)m+=cart[k]+" x "+items[k].name+" = Rs "+cart[k]*items[k].price+"\n";
+ m+="\n*Total: Rs "+s[1]+"* (delivery charges alag)\n\n*Name:* "+nm+"\n*Phone:* "+pn+"\n*Type:* "+ty+"\n";
+ if(ty!=="Pickup")m+="*Address:* "+ad+"\n";
+ if(nt)m+="*Note:* "+nt+"\n";
+ m+="\nPayment: Cash";
+ var fb=function(){window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(m),"_blank")};
+ if(!WORKER_URL){fb();return}
+ var ls=[];for(var j in cart)ls.push(cart[j]+"x "+items[j].name);
+ var sm=nm+" | "+pn+" | "+ty+(ty!=="Pickup"?" | "+ad:"")+" | "+ls.join(", ")+" | Total Rs "+s[1]+(nt?" | Note: "+nt:"");
+ var sb=$("send");sb.disabled=true;sb.textContent="Sending...";
+ fetch(WORKER_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({summary:sm})}).then(function(r){
+  if(!r.ok)throw 0;
+  cart={};items.forEach(function(_,k){draw(k)});bar();
+  $("err").style.color="#1d9d50";$("err").textContent="Order mil gaya! Hum jald aap se rabta karenge.";
+  setTimeout(function(){$("ov").classList.remove("on");$("err").textContent="";$("err").style.color=""},3500);
+ }).catch(function(){fb()}).then(function(){sb.disabled=false;sb.textContent="Send order on WhatsApp"});
+};
+</script>
+</body>
+</html>
